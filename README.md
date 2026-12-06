@@ -21,13 +21,19 @@ Unlike bot-based integrations (`xoxb-`) or third-party connectors, this skill le
 
 ## Install
 
-Install with the `skills` CLI once published to GitHub:
+Install with the `skills` CLI:
 
 ```bash
-npx skills add <your-username>/slack-skill
+npx skills add yf-hk/slack-skill
 ```
 
-Or clone this repository directly into your agent's skills directory (for example, `~/.gemini/config/skills/slack` or `~/.agents/skills/slack`).
+Or install globally for all supported agents:
+
+```bash
+npx skills add yf-hk/slack-skill -g -a '*' -y
+```
+
+Or clone [yf-hk/slack-skill](https://github.com/yf-hk/slack-skill) directly into your agent's skills directory (for example, `~/.gemini/config/skills/slack` or `~/.agents/skills/slack`).
 
 ---
 
