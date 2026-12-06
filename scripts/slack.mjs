@@ -305,6 +305,7 @@ async function main() {
       const payload = {
         channel: args.channel,
         text: args.text,
+        as_user: true,
         unfurl_links: Boolean(args.unfurl),
         unfurl_media: Boolean(args.unfurl),
       };
@@ -322,6 +323,7 @@ async function main() {
         channel: args.channel,
         ts: args.ts,
         text: args.text,
+        as_user: true,
       });
       console.log(JSON.stringify({ ok: true, channel: data.channel, ts: data.ts }, null, 2));
       break;
